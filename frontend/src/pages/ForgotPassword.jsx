@@ -1,4 +1,5 @@
 import { useState } from "react";
+import API_BASE_URL from "../services/api";
 import "./Auth.css";
 
 function ForgotPassword({ onShowLogin }) {
@@ -15,19 +16,16 @@ function ForgotPassword({ onShowLogin }) {
     setLoading(true);
 
     try {
-      const response = await fetch(
-        "http://localhost:8080/api/auth/reset-password",
-        {
-          method: "POST",
-          headers: {
-            "Content-Type": "application/json",
-          },
-          body: JSON.stringify({
-            email,
-            newPassword,
-          }),
+      const response = await fetch(`${API_BASE_URL}/auth/reset-password`, {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json",
         },
-      );
+        body: JSON.stringify({
+          email,
+          newPassword,
+        }),
+      });
 
       const data = await response.json();
 
