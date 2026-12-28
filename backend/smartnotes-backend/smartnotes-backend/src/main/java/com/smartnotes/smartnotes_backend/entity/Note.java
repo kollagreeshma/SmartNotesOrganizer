@@ -21,6 +21,8 @@ public class Note {
     private String title;
     private String description;
     private String folder;
+    private String category;
+    private String tags;
     private String date;
     private boolean favorite;
     private boolean archived;
@@ -67,7 +69,21 @@ public class Note {
     public void setDescription(String description) {
         this.description = description;
     }
+    public String getCategory() {
+        return category;
+    }
 
+    public void setCategory(String category) {
+        this.category = category;
+    }
+
+    public String getTags() {
+        return tags;
+    }
+
+    public void setTags(String tags) {
+        this.tags = tags;
+    }
     public String getFolder() {
         return folder;
     }

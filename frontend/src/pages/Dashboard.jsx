@@ -4,12 +4,14 @@ import AIAssistant from "../components/AI/AIAssistant";
 
 function Dashboard({
   notes,
+  allNotes = [],
   onToggleFavorite,
   onEdit,
   onArchive,
   onRestore,
   onDelete,
   onPermanentDelete,
+  onApplyOrganization,
 }) {
   const [showAI, setShowAI] = useState(false);
 
@@ -63,7 +65,10 @@ function Dashboard({
             ×
           </button>
 
-          <AIAssistant />
+          <AIAssistant
+            onApplyOrganization={onApplyOrganization}
+            notes={allNotes}
+          />
         </div>
       )}
     </>

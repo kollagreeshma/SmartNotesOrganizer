@@ -26,13 +26,15 @@ function useNotes(userId) {
     loadNotes();
   }, [userId]);
 
-  const addNote = async (title, description, folder) => {
+  const addNote = async (title, description, folder, category, tags) => {
     if (!userId) return;
 
     const newNote = {
       title,
       description,
       folder,
+      category,
+      tags,
       date: new Date().toISOString().split("T")[0],
       favorite: false,
       archived: false,
@@ -47,11 +49,17 @@ function useNotes(userId) {
     }
   };
 
-  const updateNote = async (id, title, description, folder) => {
+  const updateNote = async (id, title, description, folder, category, tags) => {
     const existingNote = notes.find((note) => note.id === id);
     if (!existingNote || !userId) return;
-
-    const updatedNote = { ...existingNote, title, description, folder };
+    const updatedNote = {
+      ...existingNote,
+      title,
+      description,
+      folder,
+      category,
+      tags,
+    };
 
     try {
       const savedNote = await updateNoteAPI(id, updatedNote, userId);

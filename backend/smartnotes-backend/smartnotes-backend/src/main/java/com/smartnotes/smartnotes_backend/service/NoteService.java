@@ -49,11 +49,13 @@ public class NoteService {
 
         existingNote.setTitle(updatedNote.getTitle());
         existingNote.setDescription(updatedNote.getDescription());
+        existingNote.setFolder(updatedNote.getFolder());
+        existingNote.setCategory(updatedNote.getCategory());
+        existingNote.setTags(updatedNote.getTags());
         existingNote.setDate(updatedNote.getDate());
         existingNote.setFavorite(updatedNote.isFavorite());
         existingNote.setArchived(updatedNote.isArchived());
         existingNote.setTrashed(updatedNote.isTrashed());
-
         return noteRepository.save(existingNote);
     }
 

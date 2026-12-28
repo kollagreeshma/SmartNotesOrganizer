@@ -7,6 +7,10 @@ function NoteForm({
   setDescription,
   folder,
   setFolder,
+  category,
+  setCategory,
+  tags,
+  setTags,
   editId,
   onSave,
   onUpdate,
@@ -56,6 +60,22 @@ function NoteForm({
             </option>
           ))}
         </select>
+
+        <label>Category</label>
+        <input
+          type="text"
+          placeholder="Enter category..."
+          value={category}
+          onChange={(e) => setCategory(e.target.value)}
+        />
+
+        <label>Tags</label>
+        <input
+          type="text"
+          placeholder="Enter tags separated by commas..."
+          value={tags}
+          onChange={(e) => setTags(e.target.value)}
+        />
       </div>
 
       <div className="note-form-actions">

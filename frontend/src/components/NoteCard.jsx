@@ -22,6 +22,19 @@ function NoteCard({
 
       <p className="note-description">{note.description}</p>
 
+      {note.category && (
+        <div className="note-category">
+          <strong>Category:</strong> {note.category}
+        </div>
+      )}
+
+      {note.tags && (
+        <div className="note-tags">
+          <strong>Tags:</strong>{" "}
+          {Array.isArray(note.tags) ? note.tags.join(", ") : note.tags}
+        </div>
+      )}
+
       <div className="note-card-footer">
         <span className="note-date">{note.date}</span>
 

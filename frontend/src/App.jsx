@@ -44,6 +44,8 @@ function App() {
   const [showForm, setShowForm] = useState(false);
   const [title, setTitle] = useState("");
   const [description, setDescription] = useState("");
+  const [category, setCategory] = useState("");
+  const [tags, setTags] = useState("");
   const [folder, setFolder] = useState(DEFAULT_FOLDERS[0] || "");
   const [editId, setEditId] = useState(null);
   const [searchText, setSearchText] = useState("");
@@ -67,7 +69,7 @@ function App() {
       return;
     }
 
-    addNote(title.trim(), description.trim(), folder);
+    addNote(title.trim(), description.trim(), folder, category, tags);
     handleCloseForm();
   }
 
@@ -76,6 +78,8 @@ function App() {
     setTitle(note.title);
     setDescription(note.description);
     setFolder(note.folder || DEFAULT_FOLDERS[0] || "");
+    setCategory(note.category || "");
+    setTags(note.tags || "");
     setShowForm(true);
   }
 
@@ -85,13 +89,23 @@ function App() {
       return;
     }
 
-    updateNote(editId, title.trim(), description.trim(), folder);
+    updateNote(
+      editId,
+      title.trim(),
+      description.trim(),
+      folder,
+      category,
+      tags,
+    );
+
     handleCloseForm();
   }
 
   function handleCloseForm() {
     setTitle("");
     setDescription("");
+    setCategory("");
+    setTags("");
     setFolder(DEFAULT_FOLDERS[0] || "");
     setEditId(null);
     setShowForm(false);
@@ -101,10 +115,16 @@ function App() {
     setEditId(null);
     setTitle("");
     setDescription("");
+    setCategory("");
+    setTags("");
     setFolder(DEFAULT_FOLDERS[0] || "");
     setShowForm(true);
   }
-
+  function handleApplyOrganization(organization) {
+    setCategory(organization.category || "");
+    setTags(organization.tags || "");
+    setShowForm(true);
+  }
   const filteredNotes = filterNotes(notes, searchText, activePage);
 
   const pageProps = {
@@ -132,7 +152,13 @@ function App() {
         return <Folders {...pageProps} allNotes={notes} />;
       case "Dashboard":
       default:
-        return <Dashboard {...pageProps} />;
+        return (
+          <Dashboard
+            {...pageProps}
+            allNotes={notes}
+            onApplyOrganization={handleApplyOrganization}
+          />
+        );
     }
   }
 
@@ -260,6 +286,10 @@ function App() {
             setDescription={setDescription}
             folder={folder}
             setFolder={setFolder}
+            category={category}
+            setCategory={setCategory}
+            tags={tags}
+            setTags={setTags}
             editId={editId}
             onSave={handleSaveNote}
             onUpdate={handleUpdateNote}
