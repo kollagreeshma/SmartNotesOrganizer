@@ -1,4 +1,5 @@
 const express = require("express");
+const net = require("net");
 const cors = require("cors");
 require("dotenv").config();
 const { GoogleGenAI } = require("@google/genai");
@@ -176,4 +177,29 @@ const PORT = process.env.PORT || 5000;
 
 app.listen(PORT, () => {
   console.log(`AI Service running at http://localhost:${PORT}`);
+});
+app.get("/api/db-connection-test", (req, res) => {
+  const socket = net.createConnection({
+    host: "gateway01.ap-northeast-1.prod.aws.tidbcloud.com",
+    port: 4000,
+    timeout: 10000,
+  });
+
+  socket.on("connect", () => {
+    socket.destroy();
+    res.json({ connected: true, message: "TCP connection to TiDB succeeded." });
+  });
+
+  socket.on("timeout", () => {
+    socket.destroy();
+    res
+      .status(504)
+      .json({ connected: false, message: "Connection timed out." });
+  });
+
+  socket.on("error", (error) => {
+    res
+      .status(500)
+      .json({ connected: false, message: error.code || "Connection failed." });
+  });
 });
