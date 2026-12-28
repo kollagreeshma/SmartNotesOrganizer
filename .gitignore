@@ -1,0 +1,23 @@
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Node.js
+node_modules/
+dist/
+
+# Java / Maven
+**/target/
+*.class
+
+# IDE files
+.vscode/
+.idea/
+.settings/
+.project
+.classpath
+
+# Operating system
+.DS_Store
+Thumbs.db
