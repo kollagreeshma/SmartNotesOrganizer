@@ -23,7 +23,7 @@ import com.smartnotes.smartnotes_backend.service.NoteService;
 @RequestMapping("/api/notes")
 @CrossOrigin(origins = {
 	    "http://localhost:5173",
-	    "${FRONTEND_URL:http://localhost:5173}"
+	    "https://smart-notes-organizer.netlify.app"
 	})
 public class NoteRestController {
 
