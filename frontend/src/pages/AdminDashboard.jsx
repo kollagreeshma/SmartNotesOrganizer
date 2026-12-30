@@ -1,4 +1,5 @@
 import { useEffect, useState, useRef } from "react";
+import API_BASE_URL from "../services/api";
 
 function AdminDashboard() {
   const [users, setUsers] = useState([]);
@@ -16,6 +17,10 @@ function AdminDashboard() {
       try {
         const currentUser = JSON.parse(localStorage.getItem("currentUser"));
 
+        if (!currentUser || !currentUser.email) {
+          throw new Error("Please log in again.");
+        }
+
         const email = currentUser.email;
 
         const password = window.prompt("Enter your admin password:");
@@ -29,10 +34,9 @@ function AdminDashboard() {
           Authorization: "Basic " + btoa(`${email}:${password}`),
         };
 
-        const usersResponse = await fetch(
-          "http://localhost:8080/api/admin/users",
-          { headers },
-        );
+        const usersResponse = await fetch(`${API_BASE_URL}/admin/users`, {
+          headers,
+        });
 
         if (!usersResponse.ok) {
           throw new Error("Admin authentication failed.");
@@ -41,10 +45,9 @@ function AdminDashboard() {
         const usersData = await usersResponse.json();
         setUsers(usersData);
 
-        const statsResponse = await fetch(
-          "http://localhost:8080/api/admin/stats",
-          { headers },
-        );
+        const statsResponse = await fetch(`${API_BASE_URL}/admin/stats`, {
+          headers,
+        });
 
         if (!statsResponse.ok) {
           throw new Error("Could not load admin statistics.");
@@ -53,7 +56,7 @@ function AdminDashboard() {
         const statsData = await statsResponse.json();
         setTotalUsers(statsData.totalUsers);
       } catch (err) {
-        setError(err.message);
+        setError(err.message || "Something went wrong.");
       }
     };
 
