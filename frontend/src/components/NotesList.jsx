@@ -9,6 +9,8 @@ function NotesList({
   onDelete,
   onPermanentDelete,
   onRestoreFromTrash,
+  onGetNoteVersions,
+  onRestoreNoteVersion,
 }) {
   return (
     <div className="notes-container">
@@ -26,6 +28,8 @@ function NotesList({
             onDelete={onDelete}
             onPermanentDelete={onPermanentDelete}
             onRestoreFromTrash={onRestoreFromTrash}
+            onGetNoteVersions={onGetNoteVersions}
+            onRestoreNoteVersion={onRestoreNoteVersion}
           />
         ))
       )}

@@ -1,7 +1,7 @@
 import { useState } from "react";
 import NotesList from "../components/NotesList";
 import AIAssistant from "../components/AI/AIAssistant";
-
+import { exportNotesAsPDF, exportNotesAsTXT } from "../utils/exportNotes";
 function Dashboard({
   notes,
   allNotes = [],
@@ -11,32 +11,83 @@ function Dashboard({
   onRestore,
   onDelete,
   onPermanentDelete,
+  onGetNoteVersions,
+  onRestoreNoteVersion,
   onApplyOrganization,
 }) {
   const [showAI, setShowAI] = useState(false);
-
+  const upcomingReminders = allNotes
+    .filter((note) => note.reminderDate && note.reminderTime)
+    .filter((note) => {
+      const reminderDateTime = new Date(
+        `${note.reminderDate}T${note.reminderTime}`,
+      );
+      return reminderDateTime >= new Date();
+    })
+    .sort(
+      (a, b) =>
+        new Date(`${a.reminderDate}T${a.reminderTime}`) -
+        new Date(`${b.reminderDate}T${b.reminderTime}`),
+    );
   return (
-    <>
-      <section className="recent-notes">
-        <div className="recent-notes-header">
-          <div>
-            <h2>Recent Notes</h2>
-            <p>Quickly access and manage your latest notes.</p>
-          </div>
-        </div>
+    <div className="dashboard-content-layout">
+      <div className="dashboard-main-column">
+        <section className="recent-notes">
+          <div className="recent-notes-header">
+            <div>
+              <h2>Recent Notes</h2>
+              <p>Quickly access and manage your latest notes.</p>
+            </div>
 
-        <div className="recent-notes-content">
-          <NotesList
-            notes={notes}
-            onToggleFavorite={onToggleFavorite}
-            onEdit={onEdit}
-            onArchive={onArchive}
-            onRestore={onRestore}
-            onDelete={onDelete}
-            onPermanentDelete={onPermanentDelete}
-          />
-        </div>
-      </section>
+            <div className="export-buttons">
+              <button type="button" onClick={() => exportNotesAsPDF(allNotes)}>
+                📄 Export PDF
+              </button>
+
+              <button type="button" onClick={() => exportNotesAsTXT(allNotes)}>
+                📝 Export TXT
+              </button>
+            </div>
+          </div>
+
+          <div className="recent-notes-content">
+            <NotesList
+              notes={notes}
+              onToggleFavorite={onToggleFavorite}
+              onEdit={onEdit}
+              onArchive={onArchive}
+              onRestore={onRestore}
+              onDelete={onDelete}
+              onPermanentDelete={onPermanentDelete}
+              onGetNoteVersions={onGetNoteVersions}
+              onRestoreNoteVersion={onRestoreNoteVersion}
+            />
+          </div>
+        </section>
+      </div>
+
+      <aside className="dashboard-reminders-panel">
+        <h2>Upcoming Reminders</h2>
+        <p className="reminders-subtitle">Keep track of what matters.</p>
+
+        {upcomingReminders.length === 0 ? (
+          <div className="reminders-empty-state">
+            <span>🔔</span>
+            <h3>No scheduled reminders</h3>
+            <p>Your upcoming reminders will appear here.</p>
+          </div>
+        ) : (
+          <div className="reminders-list">
+            {upcomingReminders.map((note) => (
+              <div className="reminder-item" key={note.id}>
+                <h3>{note.title}</h3>
+                <p>📅 {note.reminderDate}</p>
+                <p>🕒 {note.reminderTime}</p>
+              </div>
+            ))}
+          </div>
+        )}
+      </aside>
 
       <button
         className="ai-floating-button"
@@ -71,7 +122,7 @@ function Dashboard({
           />
         </div>
       )}
-    </>
+    </div>
   );
 }
 

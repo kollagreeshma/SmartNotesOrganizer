@@ -8,6 +8,9 @@ function AllNotes({
   onRestore,
   onDelete,
   onPermanentDelete,
+  onRestoreFromTrash,
+  onGetNoteVersions,
+  onRestoreNoteVersion,
 }) {
   return (
     <section className="recent-notes">
@@ -21,6 +24,9 @@ function AllNotes({
         onRestore={onRestore}
         onDelete={onDelete}
         onPermanentDelete={onPermanentDelete}
+        onRestoreFromTrash={onRestoreFromTrash}
+        onGetNoteVersions={onGetNoteVersions}
+        onRestoreNoteVersion={onRestoreNoteVersion}
       />
     </section>
   );

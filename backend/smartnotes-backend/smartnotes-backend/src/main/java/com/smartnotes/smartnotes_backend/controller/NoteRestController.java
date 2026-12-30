@@ -17,14 +17,15 @@ import org.springframework.web.bind.annotation.RequestParam;
 import org.springframework.web.bind.annotation.RestController;
 
 import com.smartnotes.smartnotes_backend.entity.Note;
+import com.smartnotes.smartnotes_backend.entity.NoteVersion;
 import com.smartnotes.smartnotes_backend.service.NoteService;
 
 @RestController
 @RequestMapping("/api/notes")
 @CrossOrigin(origins = {
-	    "http://localhost:5173",
-	    "https://smart-notes-organizer.netlify.app"
-	})
+    "http://localhost:5173",
+    "https://smart-notes-organizer.netlify.app"
+})
 public class NoteRestController {
 
     private final NoteService noteService;
@@ -67,6 +68,39 @@ public class NoteRestController {
         try {
             Note updatedNote = noteService.updateNote(id, note, userId);
             return ResponseEntity.ok(updatedNote);
+        } catch (RuntimeException exception) {
+            return ResponseEntity.notFound().build();
+        }
+    }
+
+    // Get all previous versions of a note
+    @GetMapping("/{id}/versions")
+    public ResponseEntity<List<NoteVersion>> getNoteVersions(
+            @PathVariable Long id,
+            @RequestParam Long userId) {
+
+        try {
+            List<NoteVersion> versions =
+                    noteService.getNoteVersions(id, userId);
+
+            return ResponseEntity.ok(versions);
+        } catch (RuntimeException exception) {
+            return ResponseEntity.notFound().build();
+        }
+    }
+
+    // Restore a selected note version
+    @PostMapping("/{id}/versions/{versionId}/restore")
+    public ResponseEntity<Note> restoreNoteVersion(
+            @PathVariable Long id,
+            @PathVariable Long versionId,
+            @RequestParam Long userId) {
+
+        try {
+            Note restoredNote =
+                    noteService.restoreNoteVersion(id, versionId, userId);
+
+            return ResponseEntity.ok(restoredNote);
         } catch (RuntimeException exception) {
             return ResponseEntity.notFound().build();
         }

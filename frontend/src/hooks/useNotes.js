@@ -6,6 +6,8 @@ import {
   updateNote as updateNoteAPI,
   deleteNote as deleteNoteAPI,
   permanentlyDeleteNote as permanentlyDeleteNoteAPI,
+  getNoteVersions as getNoteVersionsAPI,
+  restoreNoteVersion as restoreNoteVersionAPI,
 } from "../services/apiService";
 
 function useNotes(userId) {
@@ -26,7 +28,15 @@ function useNotes(userId) {
     loadNotes();
   }, [userId]);
 
-  const addNote = async (title, description, folder, category, tags) => {
+  const addNote = async (
+    title,
+    description,
+    folder,
+    category,
+    tags,
+    reminderDate,
+    reminderTime,
+  ) => {
     if (!userId) return;
 
     const newNote = {
@@ -35,6 +45,8 @@ function useNotes(userId) {
       folder,
       category,
       tags,
+      reminderDate,
+      reminderTime,
       date: new Date().toISOString().split("T")[0],
       favorite: false,
       archived: false,
@@ -49,9 +61,19 @@ function useNotes(userId) {
     }
   };
 
-  const updateNote = async (id, title, description, folder, category, tags) => {
+  const updateNote = async (
+    id,
+    title,
+    description,
+    folder,
+    category,
+    tags,
+    reminderDate,
+    reminderTime,
+  ) => {
     const existingNote = notes.find((note) => note.id === id);
     if (!existingNote || !userId) return;
+
     const updatedNote = {
       ...existingNote,
       title,
@@ -59,6 +81,8 @@ function useNotes(userId) {
       folder,
       category,
       tags,
+      reminderDate,
+      reminderTime,
     };
 
     try {
@@ -161,6 +185,36 @@ function useNotes(userId) {
     }
   };
 
+  // Fetch version history for a note
+  const getNoteVersions = async (id) => {
+    if (!userId) return [];
+
+    try {
+      return await getNoteVersionsAPI(id, userId);
+    } catch (error) {
+      console.error("Failed to load note versions:", error);
+      return [];
+    }
+  };
+
+  // Restore a selected version
+  const restoreNoteVersion = async (id, versionId) => {
+    if (!userId) return null;
+
+    try {
+      const restoredNote = await restoreNoteVersionAPI(id, versionId, userId);
+
+      setNotes((prevNotes) =>
+        prevNotes.map((note) => (note.id === id ? restoredNote : note)),
+      );
+
+      return restoredNote;
+    } catch (error) {
+      console.error("Failed to restore note version:", error);
+      return null;
+    }
+  };
+
   return {
     notes,
     addNote,
@@ -171,6 +225,8 @@ function useNotes(userId) {
     deleteNote,
     restoreFromTrash,
     permanentlyDeleteNote,
+    getNoteVersions,
+    restoreNoteVersion,
   };
 }
 

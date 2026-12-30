@@ -68,3 +68,32 @@ export async function permanentlyDeleteNote(id, userId) {
 
   return true;
 }
+
+// Get previous versions of a note
+export async function getNoteVersions(id, userId) {
+  const response = await fetch(
+    `${API_BASE_URL}/notes/${id}/versions?userId=${userId}`,
+  );
+
+  if (!response.ok) {
+    throw new Error("Failed to fetch note versions");
+  }
+
+  return response.json();
+}
+
+// Restore a selected note version
+export async function restoreNoteVersion(id, versionId, userId) {
+  const response = await fetch(
+    `${API_BASE_URL}/notes/${id}/versions/${versionId}/restore?userId=${userId}`,
+    {
+      method: "POST",
+    },
+  );
+
+  if (!response.ok) {
+    throw new Error("Failed to restore note version");
+  }
+
+  return response.json();
+}

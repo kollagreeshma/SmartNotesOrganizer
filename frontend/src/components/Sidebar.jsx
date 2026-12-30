@@ -9,7 +9,7 @@ const menuIcons = {
   Trash: "♲",
 };
 
-function Sidebar({ activePage, setActivePage }) {
+function Sidebar({ activePage, setActivePage, isAdmin }) {
   return (
     <aside className="sidebar">
       <div className="sidebar-logo">
@@ -28,10 +28,20 @@ function Sidebar({ activePage, setActivePage }) {
             className={`sidebar-item ${activePage === item ? "active" : ""}`}
           >
             <span className="sidebar-icon">{menuIcons[item] || "•"}</span>
-
             <span>{item}</span>
           </button>
         ))}
+
+        {isAdmin && (
+          <button
+            type="button"
+            onClick={() => setActivePage("Admin")}
+            className={`sidebar-item ${activePage === "Admin" ? "active" : ""}`}
+          >
+            <span className="sidebar-icon">⚙</span>
+            <span>Admin Panel</span>
+          </button>
+        )}
       </nav>
 
       <div className="sidebar-footer">Your notes, all in one place.</div>

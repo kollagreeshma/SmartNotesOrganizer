@@ -1,6 +1,8 @@
 
 package com.smartnotes.smartnotes_backend.service;
 
+import java.util.List;
+
 import org.springframework.security.crypto.password.PasswordEncoder;
 import org.springframework.stereotype.Service;
 
@@ -31,6 +33,9 @@ public class UserService {
 
         user.setPassword(encodedPassword);
 
+        // Every new registration gets USER role
+        user.setRole("USER");
+
         return userRepository.save(user);
     }
 
@@ -47,7 +52,8 @@ public class UserService {
 
         return user;
     }
- // Reset User Password
+
+    // Reset User Password
     public void resetPassword(String email, String newPassword) {
 
         User user = userRepository.findByEmail(email)
@@ -62,5 +68,20 @@ public class UserService {
         user.setPassword(passwordEncoder.encode(newPassword));
 
         userRepository.save(user);
+    }
+
+    // Get all registered users
+    public List<User> getAllUsers() {
+        return userRepository.findAll();
+    }
+
+    // Get users by role
+    public List<User> getUsersByRole(String role) {
+        return userRepository.findByRole(role);
+    }
+
+    // Get total registered users
+    public long getTotalUsers() {
+        return userRepository.count();
     }
 }

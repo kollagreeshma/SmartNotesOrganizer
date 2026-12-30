@@ -52,30 +52,28 @@ public class UserController {
         }
     }
 
-    // User Login API
+ // User Login API
     @PostMapping("/login")
     public ResponseEntity<?> loginUser(
             @RequestBody Map<String, String> loginData) {
-
         try {
             User user = userService.loginUser(
-                loginData.get("email"),
-                loginData.get("password")
+                    loginData.get("email"),
+                    loginData.get("password")
             );
 
             return ResponseEntity.ok(
-                Map.of(
-                    "message", "Login successful",
-                    "id", user.getId(),
-                    "name", user.getName(),
-                    "email", user.getEmail()
-                )
+                    Map.of(
+                            "message", "Login successful",
+                            "id", user.getId(),
+                            "name", user.getName(),
+                            "email", user.getEmail(),
+                            "role", user.getRole()
+                    )
             );
-
         } catch (RuntimeException exception) {
-
             return ResponseEntity.status(HttpStatus.UNAUTHORIZED).body(
-                Map.of("message", exception.getMessage())
+                    Map.of("message", exception.getMessage())
             );
         }
     }

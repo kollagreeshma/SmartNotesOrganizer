@@ -21,3 +21,8 @@ dist/
 # Operating system
 .DS_Store
 Thumbs.db
+# Uploaded user attachments
+**/uploads/
+
+# Local environment configuration
+application-local.properties

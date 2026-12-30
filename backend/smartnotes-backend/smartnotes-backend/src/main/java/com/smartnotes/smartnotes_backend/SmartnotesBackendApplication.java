@@ -1,13 +1,14 @@
 package com.smartnotes.smartnotes_backend;
 
 import java.net.InetAddress;
+import org.springframework.scheduling.annotation.EnableScheduling;
 import java.net.InetSocketAddress;
 import java.net.Socket;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
-
 @SpringBootApplication
+@EnableScheduling
 public class SmartnotesBackendApplication {
 
     public static void main(String[] args) {

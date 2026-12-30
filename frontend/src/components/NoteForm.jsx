@@ -1,5 +1,4 @@
 import { DEFAULT_FOLDERS } from "../constants";
-
 function NoteForm({
   title,
   setTitle,
@@ -11,6 +10,10 @@ function NoteForm({
   setCategory,
   tags,
   setTags,
+  reminderDate,
+  setReminderDate,
+  reminderTime,
+  setReminderTime,
   editId,
   onSave,
   onUpdate,
@@ -68,7 +71,6 @@ function NoteForm({
           value={category}
           onChange={(e) => setCategory(e.target.value)}
         />
-
         <label>Tags</label>
         <input
           type="text"
@@ -76,6 +78,21 @@ function NoteForm({
           value={tags}
           onChange={(e) => setTags(e.target.value)}
         />
+        <div className="reminder-form-group">
+          <label>Reminder Date</label>
+          <input
+            type="date"
+            value={reminderDate}
+            onChange={(e) => setReminderDate(e.target.value)}
+          />
+
+          <label>Reminder Time</label>
+          <input
+            type="time"
+            value={reminderTime}
+            onChange={(e) => setReminderTime(e.target.value)}
+          />
+        </div>
       </div>
 
       <div className="note-form-actions">

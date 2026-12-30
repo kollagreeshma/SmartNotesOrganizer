@@ -24,6 +24,8 @@ public class Note {
     private String category;
     private String tags;
     private String date;
+    private String reminderDate;
+    private String reminderTime;
     private boolean favorite;
     private boolean archived;
     private boolean trashed;
@@ -95,7 +97,21 @@ public class Note {
     public String getDate() {
         return date;
     }
+    public String getReminderDate() {
+        return reminderDate;
+    }
 
+    public void setReminderDate(String reminderDate) {
+        this.reminderDate = reminderDate;
+    }
+
+    public String getReminderTime() {
+        return reminderTime;
+    }
+
+    public void setReminderTime(String reminderTime) {
+        this.reminderTime = reminderTime;
+    }
     public void setDate(String date) {
         this.date = date;
     }

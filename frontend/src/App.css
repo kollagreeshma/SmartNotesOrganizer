@@ -1017,3 +1017,1530 @@ body {
   }
 }
 
+/* NoteSpace - Figma inspired green theme */
+
+body {
+  background-color: #ffffff;
+  color: #171717;
+  font-family: Arial, sans-serif;
+}
+
+.sidebar-logo h2,
+.logo-icon {
+  color: #168447;
+}
+
+.sidebar-item:hover,
+.sidebar-item.active {
+  background: #eaf5ee;
+  color: #168447;
+}
+
+.create-button,
+.logout-button,
+.save-note-button {
+  background: #168447 !important;
+  color: #ffffff !important;
+}
+
+.create-button:hover,
+.logout-button:hover,
+.save-note-button:hover {
+  background: #116b38 !important;
+}
+
+.search-bar:focus,
+.note-form-fields input:focus,
+.note-form-fields textarea:focus,
+.note-form select:focus {
+  border-color: #168447;
+  box-shadow: 0 0 0 3px rgba(22, 132, 71, 0.10);
+}
+
+.note-folder-label {
+  background: #eaf5ee;
+  color: #168447;
+}
+
+.folder-card:hover {
+  border-color: #a7d7b8;
+  box-shadow: 0 12px 25px rgba(22, 132, 71, 0.08);
+}
+
+.welcome-container {
+  background: #ffffff;
+}
+
+.welcome-tagline,
+.welcome-card h1 span {
+  color: #168447;
+}
+
+.welcome-login-button {
+  background: #168447;
+}
+
+.welcome-login-button:hover {
+  background: #116b38;
+}
+
+.welcome-register-button {
+  background: #eaf5ee;
+  color: #168447;
+}
+/* Consistent green theme for remaining pages */
+
+.folders-subtitle,
+.folder-card-footer {
+  color: #168447;
+}
+
+.folders-header h2 {
+  color: #1e293b;
+}
+
+.folders-count {
+  background: #eaf5ee;
+  border-color: #d5eadc;
+}
+
+.folders-count strong {
+  color: #168447;
+}
+
+.folder-card:hover {
+  border-color: #a7d7b8;
+  box-shadow: 0 12px 25px rgba(22, 132, 71, 0.08);
+}
+
+.folder-icon {
+  background: #eaf5ee;
+}
+
+.folder-number {
+  color: #168447;
+}
+
+.folder-back-button {
+  background: #168447;
+}
+
+.folder-back-button:hover {
+  background: #116b38;
+}
+
+.welcome-card h1 {
+  color: #1e293b;
+}
+
+.welcome-logo {
+  background: #eaf5ee;
+  color: #168447;
+}
+
+.welcome-feature {
+  border-color: #d5eadc;
+  background: #f7fbf8;
+}
+
+.welcome-footer {
+  color: #94a3b8;
+}
+/* Figma-inspired pastel note cards */
+
+.note-card {
+  background: #ffffff;
+  border: 1px solid #e5eee8;
+  border-radius: 16px;
+  padding: 24px;
+  box-shadow: 0 3px 12px rgba(22, 132, 71, 0.03);
+  transition: all 0.25s ease;
+}
+
+.note-card:hover {
+  transform: translateY(-4px);
+  border-color: #a7d7b8;
+  box-shadow: 0 10px 25px rgba(22, 132, 71, 0.09);
+}
+
+.note-card-header h3 {
+  color: #24352a;
+}
+
+.note-description {
+  color: #647568;
+  line-height: 1.7;
+}
+
+.note-card-footer {
+  border-bottom-color: #edf3ef;
+}
+
+.edit-button {
+  background: #eaf5ee;
+  color: #168447;
+}
+
+.edit-button:hover {
+  background: #d5eadc;
+}
+/* Soft NoteSpace dashboard background */
+
+.main-content {
+  background: #f7faf8;
+}
+
+.recent-notes {
+  background: #ffffff;
+  border-color: #e5eee8;
+}
+
+.stat-card {
+  background: #ffffff;
+  border-color: #e5eee8;
+}
+/* Modern dashboard statistics cards */
+
+.stat-card {
+  border-radius: 16px;
+  padding: 24px;
+  box-shadow: 0 3px 12px rgba(22, 132, 71, 0.04);
+}
+
+.stat-card:hover {
+  transform: translateY(-4px);
+  border-color: #b7dcc4;
+  box-shadow: 0 10px 22px rgba(22, 132, 71, 0.08);
+}
+
+.stat-card h2 {
+  color: #168447;
+  font-size: 30px;
+  font-weight: 700;
+}
+
+.stat-card p {
+  color: #647568;
+}
+/* Figma-inspired search bar */
+
+.search-bar {
+  background: #ffffff;
+  border: 1px solid #dce9df;
+  border-radius: 12px;
+  padding: 13px 15px 13px 40px;
+  transition: all 0.2s ease;
+}
+
+.search-bar:focus {
+  border-color: #168447;
+  box-shadow: 0 0 0 3px rgba(22, 132, 71, 0.10);
+}
+
+.search-bar::placeholder {
+  color: #9aaa9e;
+}
+/* NoteSpace dashboard heading */
+
+.header-title h1 {
+  color: #203b2a;
+  font-size: 32px;
+  font-weight: 700;
+  letter-spacing: -0.5px;
+}
+
+.header-title p {
+  color: #849589;
+  font-size: 14px;
+  margin-top: 5px;
+}
+
+.dashboard-header {
+  margin-bottom: 35px;
+}
+/* Figma-inspired Create Note button */
+
+.create-button {
+  background: #168447 !important;
+  color: #ffffff !important;
+  border-radius: 10px;
+  padding: 13px 20px;
+  font-weight: 600;
+  box-shadow: 0 3px 8px rgba(22, 132, 71, 0.12);
+  transition: all 0.2s ease;
+}
+
+.create-button:hover {
+  background: #116b38 !important;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 14px rgba(22, 132, 71, 0.18);
+}
+/* NoteSpace sidebar navigation */
+
+.sidebar {
+  background: #ffffff;
+  border-right: 1px solid #e8f0ea;
+}
+
+.sidebar-item {
+  border-radius: 10px;
+  padding: 14px;
+  transition: all 0.2s ease;
+}
+
+.sidebar-item:hover {
+  background: #f2f8f4;
+  color: #168447;
+}
+
+.sidebar-item.active {
+  background: #eaf5ee;
+  color: #168447;
+  font-weight: 600;
+}
+
+.sidebar-label {
+  color: #91a397;
+  letter-spacing: 1px;
+}
+/* NoteSpace logout button */
+
+.logout-button {
+  background: #eaf5ee !important;
+  color: #168447 !important;
+  border: 1px solid #d5eadc !important;
+  border-radius: 10px !important;
+  padding: 10px 20px !important;
+  transition: all 0.2s ease;
+}
+
+.logout-button:hover {
+  background: #d5eadc !important;
+  color: #116b38 !important;
+  transform: translateY(-1px);
+}
+/* NoteSpace Recent Notes section */
+
+.recent-notes {
+  border-radius: 18px;
+  padding: 28px;
+  box-shadow: 0 4px 18px rgba(22, 132, 71, 0.04);
+}
+
+.recent-notes-header h2 {
+  color: #203b2a;
+  font-size: 23px;
+  font-weight: 700;
+}
+
+.recent-notes-header p {
+  color: #849589;
+  line-height: 1.6;
+}
+
+/* Modern Smart Notes Landing Page */
+
+.welcome-container {
+  display: block;
+  width: 100%;
+  min-height: 100vh;
+  box-sizing: border-box;
+  background: #f7faf8;
+  color: #203b2a;
+  padding: 0 6%;
+}
+
+.landing-navbar {
+  min-height: 85px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid #e5eee8;
+}
+
+.landing-brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 23px;
+  font-weight: 750;
+  color: #203b2a;
+}
+
+.landing-brand-icon {
+  color: #168447;
+  font-size: 30px;
+}
+
+.landing-nav-links {
+  display: flex;
+  gap: 35px;
+}
+
+.landing-nav-links a {
+  color: #647568;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.landing-nav-links a:hover {
+  color: #168447;
+}
+
+.landing-nav-button,
+.landing-primary-button {
+  background: #168447;
+  color: white;
+  border: none;
+  border-radius: 9px;
+  padding: 13px 23px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.landing-nav-button:hover,
+.landing-primary-button:hover {
+  background: #116b38;
+}
+
+.landing-hero {
+  display: grid;
+  grid-template-columns: 1fr 1.1fr;
+  align-items: center;
+  gap: 55px;
+  padding: 90px 0;
+}
+
+.landing-eyebrow {
+  color: #168447;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.landing-hero-content h1 {
+  font-size: clamp(38px, 5vw, 60px);
+  line-height: 1.12;
+  margin: 22px 0;
+  color: #203b2a;
+}
+
+.landing-hero-content h1 span {
+  display: block;
+  color: #168447;
+}
+
+.landing-hero-content > p {
+  color: #718176;
+  font-size: 16px;
+  line-height: 1.8;
+  max-width: 470px;
+}
+
+.landing-hero-buttons {
+  display: flex;
+  gap: 14px;
+  margin-top: 30px;
+}
+
+.landing-secondary-button {
+  background: white;
+  color: #168447;
+  border: 1px solid #b7dcc4;
+  border-radius: 9px;
+  padding: 13px 23px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.landing-trust-text {
+  color: #91a397;
+  font-size: 12px;
+  margin-top: 25px;
+}
+
+.landing-preview {
+  background: white;
+  border: 1px solid #e5eee8;
+  border-radius: 18px;
+  box-shadow: 0 20px 55px rgba(22, 132, 71, 0.10);
+  overflow: hidden;
+}
+
+.landing-preview-header {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px;
+  border-bottom: 1px solid #edf3ef;
+  font-weight: 700;
+}
+
+.landing-preview-status {
+  color: #168447;
+  font-size: 12px;
+}
+
+.landing-preview-body {
+  display: grid;
+  grid-template-columns: 125px 1fr;
+  min-height: 300px;
+}
+
+.landing-preview-sidebar {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  padding: 25px 12px;
+  background: #f7faf8;
+  color: #718176;
+  font-size: 11px;
+}
+
+.landing-preview-sidebar span:first-child {
+  color: #168447;
+  font-weight: 700;
+}
+
+.landing-preview-notes {
+  padding: 25px;
+}
+
+.landing-preview-notes h3 {
+  margin: 0 0 6px;
+  color: #203b2a;
+}
+
+.landing-preview-notes > p {
+  color: #91a397;
+  font-size: 12px;
+  margin-bottom: 20px;
+}
+
+.landing-preview-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.preview-note {
+  padding: 16px;
+  border-radius: 10px;
+  min-height: 90px;
+  font-size: 12px;
+}
+
+.preview-note p {
+  color: #647568;
+  line-height: 1.5;
+  margin-top: 8px;
+}
+
+.preview-note-green { background: #eaf5ee; }
+.preview-note-yellow { background: #fff5d9; }
+.preview-note-pink { background: #fcecf0; }
+.preview-note-blue { background: #eaf2fc; }
+
+.landing-features {
+  text-align: center;
+  padding: 45px 0;
+}
+
+.landing-features h2 {
+  color: #203b2a;
+  margin-bottom: 30px;
+}
+
+.landing-feature-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.landing-feature-grid div {
+  padding: 25px;
+  background: white;
+  border: 1px solid #e5eee8;
+  border-radius: 12px;
+}
+
+.landing-footer {
+  text-align: center;
+  padding: 30px 0;
+  color: #91a397;
+  font-size: 13px;
+}
+
+@media (max-width: 850px) {
+  .landing-hero {
+    grid-template-columns: 1fr;
+    padding: 55px 0;
+  }
+}
+
+@media (max-width: 550px) {
+  .welcome-container {
+    padding: 0 5%;
+  }
+
+  .landing-nav-links {
+    display: none;
+  }
+
+  .landing-hero-buttons {
+    flex-wrap: wrap;
+  }
+
+  .landing-preview-body {
+    grid-template-columns: 1fr;
+  }
+
+  .landing-preview-sidebar {
+    display: none;
+  }
+
+  .landing-feature-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Dashboard with reminders panel */
+
+.dashboard-content-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 280px;
+  gap: 24px;
+  align-items: start;
+  width: 100%;
+}
+
+.dashboard-main-column {
+  min-width: 0;
+}
+
+.dashboard-reminders-panel {
+  background: #ffffff;
+  border: 1px solid #e5eee8;
+  border-radius: 18px;
+  padding: 24px;
+  min-height: 250px;
+  box-shadow: 0 4px 18px rgba(22, 132, 71, 0.04);
+}
+
+.dashboard-reminders-panel h2 {
+  color: #203b2a;
+  font-size: 19px;
+  margin-bottom: 8px;
+}
+
+.reminders-subtitle {
+  color: #849589;
+  font-size: 13px;
+  margin-bottom: 25px;
+}
+
+.reminders-empty-state {
+  text-align: center;
+  padding: 25px 5px;
+  background: #f7faf8;
+  border-radius: 12px;
+}
+
+.reminders-empty-state span {
+  font-size: 30px;
+}
+
+.reminders-empty-state h3 {
+  color: #203b2a;
+  font-size: 14px;
+  margin: 12px 0 8px;
+}
+
+.reminders-empty-state p {
+  color: #849589;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+@media (max-width: 900px) {
+  .dashboard-content-layout {
+    grid-template-columns: 1fr;
+  }
+}
+.reminders-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  max-height: 450px;
+  overflow-y: auto;
+}
+
+.reminder-item {
+  padding: 14px;
+  background: #f7faf8;
+  border: 1px solid #e5eee8;
+  border-left: 4px solid #36a269;
+  border-radius: 10px;
+}
+
+.reminder-item h3 {
+  color: #203b2a;
+  font-size: 14px;
+  margin-bottom: 10px;
+  overflow-wrap: anywhere;
+}
+
+.reminder-item p {
+  color: #718477;
+  font-size: 12px;
+  margin: 5px 0;
+}
+.enable-reminders-button {
+  background: #36a269;
+  color: white;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  margin-right: 12px;
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.enable-reminders-button:hover {
+  background: #288653;
+  transform: translateY(-1px);
+}
+
+.enable-reminders-button:active {
+  transform: translateY(0);
+}
+
+/* Landing page feature section */
+.landing-features {
+  padding: 80px 8%;
+  text-align: center;
+  background: #f7faf7;
+}
+
+.landing-section-description {
+  color: #68756c;
+  margin: 12px auto 35px;
+  max-width: 600px;
+  line-height: 1.7;
+}
+
+.landing-feature-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+  margin-top: 35px;
+}
+
+.landing-feature-card {
+  background: #ffffff;
+  padding: 30px 24px;
+  border: 1px solid #e4eee5;
+  border-radius: 18px;
+  text-align: left;
+  box-shadow: 0 5px 20px rgba(30, 70, 40, 0.04);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.landing-feature-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 28px rgba(30, 70, 40, 0.1);
+}
+
+.landing-feature-card > span {
+  font-size: 32px;
+}
+
+.landing-feature-card h3 {
+  color: #245b36;
+  margin: 18px 0 10px;
+}
+
+.landing-feature-card p {
+  color: #68756c;
+  line-height: 1.7;
+  margin: 0;
+}
+
+@media (max-width: 900px) {
+  .landing-feature-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .landing-features {
+    padding: 55px 6%;
+  }
+
+  .landing-feature-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* How Smart Notes Works */
+.landing-how-it-works {
+  padding: 85px 8%;
+  text-align: center;
+  background: #ffffff;
+}
+
+.landing-how-it-works h2 {
+  color: #245b36;
+  margin-top: 15px;
+}
+
+.landing-steps-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 25px;
+  margin: 45px 0 35px;
+}
+
+.landing-step-card {
+  padding: 32px 25px;
+  border-radius: 18px;
+  background: #f5faf5;
+  border: 1px solid #e1eee2;
+  text-align: left;
+}
+
+.landing-step-card > span {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  border-radius: 14px;
+  background: #e0f1e2;
+  color: #28743e;
+  font-size: 19px;
+  font-weight: 700;
+}
+
+.landing-step-card h3 {
+  color: #245b36;
+  margin: 22px 0 10px;
+}
+
+.landing-step-card p {
+  color: #68756c;
+  line-height: 1.7;
+}
+
+.landing-how-it-works > .landing-primary-button {
+  margin-top: 10px;
+}
+
+@media (max-width: 800px) {
+  .landing-steps-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .landing-how-it-works {
+    padding: 55px 6%;
+  }
+}
+/* About Smart Notes section */
+.landing-about {
+  padding: 85px 8%;
+  text-align: center;
+  background: #f5faf5;
+}
+
+.landing-about h2 {
+  color: #245b36;
+  margin: 18px 0;
+}
+
+.landing-about p {
+  max-width: 650px;
+  margin: 0 auto 30px;
+  color: #68756c;
+  line-height: 1.8;
+  font-size: 16px;
+}
+
+.landing-about .landing-primary-button {
+  margin-top: 10px;
+}
+
+@media (max-width: 600px) {
+  .landing-about {
+    padding: 55px 6%;
+  }
+}
+/* Landing page Get Started section */
+.landing-cta {
+  padding: 85px 8%;
+  text-align: center;
+  background: linear-gradient(135deg, #174c2b, #32834b);
+  color: #ffffff;
+}
+
+.landing-cta > span {
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  color: #c5e8ce;
+}
+
+.landing-cta h2 {
+  margin: 18px 0;
+  font-size: 36px;
+  color: #ffffff;
+}
+
+.landing-cta p {
+  max-width: 620px;
+  margin: 0 auto 30px;
+  line-height: 1.8;
+  color: #e0f0e4;
+}
+
+.landing-cta-button {
+  padding: 14px 28px;
+  border: none;
+  border-radius: 10px;
+  background: #ffffff;
+  color: #245b36;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: transform 0.2s ease, background 0.2s ease;
+}
+
+.landing-cta-button:hover {
+  transform: translateY(-3px);
+  background: #e8f5eb;
+}
+
+.landing-cta small {
+  display: block;
+  margin-top: 20px;
+  color: #d3e9d8;
+}
+
+@media (max-width: 600px) {
+  .landing-cta {
+    padding: 60px 6%;
+  }
+
+  .landing-cta h2 {
+    font-size: 27px;
+  }
+}
+
+/* Version History */
+.note-version-history {
+  margin-top: 18px;
+  padding: 15px;
+  border: 1px solid #d8dce5;
+  border-radius: 10px;
+  background: #f8f9fc;
+}
+
+.note-version-history h4 {
+  margin-top: 0;
+  margin-bottom: 12px;
+  color: #333;
+}
+
+.note-version-item {
+  padding: 12px;
+  margin-bottom: 12px;
+  border: 1px solid #e0e3eb;
+  border-radius: 8px;
+  background: #ffffff;
+}
+
+.note-version-item strong {
+  display: block;
+  margin-bottom: 8px;
+  color: #333;
+}
+
+.note-version-item p {
+  margin-bottom: 8px;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  color: #555;
+}
+
+.note-version-item small {
+  display: block;
+  margin-bottom: 10px;
+  color: #777;
+}
+
+.note-attachments {
+  margin-top: 18px;
+  padding: 15px;
+  border: 1px solid #e0e0e0;
+  border-radius: 10px;
+  background: #f9fafb;
+}
+
+.note-attachments h4 {
+  margin: 0 0 12px;
+  font-size: 16px;
+  color: #333;
+}
+
+.note-attachments input[type="file"] {
+  display: block;
+  width: 100%;
+  margin: 10px 0;
+  padding: 8px;
+  border: 1px dashed #aaa;
+  border-radius: 6px;
+  background: white;
+  font-size: 13px;
+}
+
+.note-attachments input[type="file"]:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.note-attachments button {
+  margin: 5px 5px 5px 0;
+  padding: 8px 13px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 13px;
+  transition: 0.2s ease;
+}
+
+.note-attachment-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 10px;
+  padding: 10px;
+  border: 1px solid #e5e7eb;
+  border-radius: 7px;
+  background: white;
+}
+
+.note-attachment-item span {
+  flex: 1;
+  min-width: 120px;
+  overflow-wrap: anywhere;
+  font-size: 13px;
+  color: #333;
+}
+
+.note-attachments .archive-button {
+  background: #2563eb;
+  color: white;
+}
+
+.note-attachments .archive-button:hover {
+  background: #1d4ed8;
+}
+
+.note-attachments .delete-button {
+  background: #dc2626;
+  color: white;
+}
+
+.note-attachments .delete-button:hover {
+  background: #b91c1c;
+}
+
+.note-attachments p {
+  font-size: 13px;
+  color: #666;
+  margin: 10px 0;
+}
+
+/* Mobile responsive */
+@media (max-width: 480px) {
+  .note-attachments {
+    padding: 10px;
+  }
+
+  .note-attachment-item {
+    align-items: flex-start;
+  }
+
+  .note-attachment-item button {
+    flex: 1;
+  }
+}
+
+/* Choose File Button Styling */
+.note-attachments input[type="file"]::file-selector-button {
+  background: #2563eb;
+  color: white;
+  border: none;
+  padding: 9px 14px;
+  margin-right: 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: background 0.2s ease;
+}
+
+.note-attachments input[type="file"]::file-selector-button:hover {
+  background: #1d4ed8;
+}
+
+.note-attachments input[type="file"]:disabled::file-selector-button {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+.choose-file-button {
+  display: inline-block;
+  padding: 9px 16px;
+  background: #2563eb;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 500;
+  margin: 8px 0;
+}
+
+.choose-file-button:hover {
+  background: #1d4ed8;
+}
+
+.choose-file-button input[type="file"] {
+  display: none;
+}
+/* Export Notes Buttons */
+.export-buttons {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-top: 10px;
+}
+
+.export-buttons button {
+  padding: 10px 16px;
+  border: none;
+  border-radius: 7px;
+  background: #2563eb;
+  color: white;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.export-buttons button:hover {
+  background: #1d4ed8;
+}
+
+@media (max-width: 600px) {
+  .export-buttons {
+    width: 100%;
+  }
+
+  .export-buttons button {
+    flex: 1;
+  }
+}
+/* Theme Toggle Button */
+.theme-toggle-button {
+  margin-right: 10px;
+  padding: 9px 15px;
+  border: 1px solid #d1d5db;
+  border-radius: 7px;
+  background: #ffffff;
+  color: #333333;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+/* Dark Theme */
+body[data-theme="dark"] {
+  background: #111827;
+  color: #f9fafb;
+}
+
+body[data-theme="dark"] .app {
+  background: #111827;
+  color: #f9fafb;
+}
+
+body[data-theme="dark"] .main-content {
+  background: #111827;
+  color: #f9fafb;
+}
+
+body[data-theme="dark"] .recent-notes,
+body[data-theme="dark"] .dashboard-reminders-panel,
+body[data-theme="dark"] .note-card,
+body[data-theme="dark"] .stats-card {
+  background: #1f2937;
+  color: #f9fafb;
+  border-color: #374151;
+}
+
+body[data-theme="dark"] h1,
+body[data-theme="dark"] h2,
+body[data-theme="dark"] h3,
+body[data-theme="dark"] p,
+body[data-theme="dark"] span {
+  color: inherit;
+}
+
+body[data-theme="dark"] .theme-toggle-button {
+  background: #374151;
+  color: white;
+  border-color: #4b5563;
+}
+
+body[data-theme="dark"] .note-attachments {
+  background: #1f2937;
+  border-color: #374151;
+}
+
+body[data-theme="dark"] .note-attachment-item {
+  background: #111827;
+  border-color: #374151;
+}
+
+body[data-theme="dark"] .note-attachment-item span {
+  color: #f9fafb;
+}
+
+body[data-theme="dark"] input,
+body[data-theme="dark"] textarea,
+body[data-theme="dark"] select {
+  background: #374151;
+  color: white;
+  border-color: #4b5563;
+}
+/* Dark Mode - Statistics Cards */
+body[data-theme="dark"] .stat-card {
+  background: #1f2937;
+  color: #f9fafb;
+  border: 1px solid #374151;
+  box-shadow: none;
+}
+
+body[data-theme="dark"] .stat-card h2,
+body[data-theme="dark"] .stat-card p {
+  color: #f9fafb;
+}
+
+body[data-theme="dark"] .stat-card .stat-icon {
+  color: #f9fafb;
+}
+/* Dark Mode - Sidebar */
+body[data-theme="dark"] .sidebar {
+  background: #1f2937;
+  color: #f9fafb;
+  border-right: 1px solid #374151;
+}
+
+body[data-theme="dark"] .sidebar-logo h2,
+body[data-theme="dark"] .sidebar-label,
+body[data-theme="dark"] .sidebar-footer {
+  color: #f9fafb;
+}
+
+body[data-theme="dark"] .sidebar-item {
+  background: transparent;
+  color: #d1d5db;
+}
+
+body[data-theme="dark"] .sidebar-item:hover {
+  background: #374151;
+  color: white;
+}
+
+body[data-theme="dark"] .sidebar-item.active {
+  background: #065f46;
+  color: #ffffff;
+}
+
+body[data-theme="dark"] .sidebar-icon {
+  color: inherit;
+}
+/* Dark Mode - Upcoming Reminders */
+body[data-theme="dark"] .reminders-empty-state {
+  background: #1f2937;
+  color: #f9fafb;
+  border-color: #374151;
+}
+
+body[data-theme="dark"] .reminders-empty-state h3,
+body[data-theme="dark"] .reminders-empty-state p {
+  color: #f9fafb;
+}
+
+body[data-theme="dark"] .reminder-item {
+  background: #1f2937;
+  color: #f9fafb;
+  border-color: #374151;
+}
+
+body[data-theme="dark"] .reminder-item h3,
+body[data-theme="dark"] .reminder-item p {
+  color: #f9fafb;
+}
+/* Dark Mode - Folder Cards */
+body[data-theme="dark"] .folders-page {
+  color: #f9fafb;
+}
+
+body[data-theme="dark"] .folder-card {
+  background: #1f2937;
+  border: 1px solid #374151;
+  color: #f9fafb;
+}
+
+body[data-theme="dark"] .folder-card h3 {
+  color: #ffffff !important;
+}
+
+body[data-theme="dark"] .folder-card p {
+  color: #d1d5db !important;
+}
+
+body[data-theme="dark"] .folder-card-footer {
+  color: #93c5fd;
+}
+
+body[data-theme="dark"] .folder-number {
+  color: #9ca3af;
+}
+
+body[data-theme="dark"] .folders-subtitle,
+body[data-theme="dark"] .folders-description,
+body[data-theme="dark"] .folders-empty {
+  color: #d1d5db;
+}
+
+body[data-theme="dark"] .folders-header h2 {
+  color: #ffffff;
+}
+
+body[data-theme="dark"] .folders-count {
+  background: #1f2937;
+  color: #ffffff;
+  border-color: #374151;
+}
+
+body[data-theme="dark"] .folders-count strong,
+body[data-theme="dark"] .folders-count small {
+  color: #ffffff;
+}
+/* Fix folder names in Dark Mode */
+body[data-theme="dark"] .folder-card h3 {
+  color: #ffffff !important;
+  opacity: 1 !important;
+  visibility: visible !important;
+  background: transparent !important;
+  text-shadow: none !important;
+}
+
+body[data-theme="dark"] .folder-card {
+  background-color: #1f2937 !important;
+  color: #ffffff !important;
+}
+/* Force folder titles to display in dark mode */
+body[data-theme="dark"] .folders-page .folders-grid .folder-card h3 {
+  display: block !important;
+  color: #ffffff !important;
+  opacity: 1 !important;
+  visibility: visible !important;
+  font-size: 17px !important;
+  -webkit-text-fill-color: #ffffff !important;
+  position: relative !important;
+  z-index: 2 !important;
+}
+
+body[data-theme="dark"] .folders-page .folders-grid .folder-card {
+  background: #1f2937 !important;
+}
+
+body[data-theme="dark"] .folders-page .folders-grid .folder-card * {
+  visibility: visible;
+}
+/* Dark Mode - Note Folder Label */
+body[data-theme="dark"] .note-card .note-folder-label {
+  color: #93c5fd !important;
+  background-color: #374151 !important;
+  border: 1px solid #4b5563;
+  padding: 5px 10px;
+  border-radius: 6px;
+  display: inline-block;
+  opacity: 1 !important;
+  visibility: visible !important;
+  -webkit-text-fill-color: #93c5fd !important;
+}
+/* Dark Mode - Note Attachments */
+body[data-theme="dark"] .note-attachments {
+  background: #1f2937 !important;
+  border: 1px solid #374151 !important;
+  color: #f9fafb !important;
+}
+
+body[data-theme="dark"] .note-attachments h4 {
+  color: #ffffff !important;
+}
+
+body[data-theme="dark"] .note-attachment-item {
+  background: #111827 !important;
+  border: 1px solid #374151 !important;
+  color: #ffffff !important;
+}
+
+body[data-theme="dark"] .note-attachment-item span {
+  color: #ffffff !important;
+  -webkit-text-fill-color: #ffffff !important;
+  visibility: visible !important;
+  opacity: 1 !important;
+}
+
+body[data-theme="dark"] .choose-file-button {
+  color: #ffffff !important;
+  background: #374151 !important;
+  border-color: #4b5563 !important;
+}
+
+/* Admin Dashboard */
+.admin-dashboard {
+  width: 100%;
+  padding: 24px;
+}
+
+.admin-dashboard h1 {
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 24px;
+}
+
+.admin-stats-card {
+  background: var(--card-bg, #ffffff);
+  border: 1px solid var(--border-color, #e5e7eb);
+  border-radius: 14px;
+  padding: 24px;
+  margin: 20px 0 30px;
+  max-width: 280px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.05);
+}
+
+.admin-stats-card h3 {
+  font-size: 15px;
+  margin: 0 0 12px;
+  color: var(--text-secondary, #777777);
+}
+
+.admin-stats-card h2 {
+  font-size: 36px;
+  margin: 0;
+  font-weight: 700;
+}
+
+.admin-dashboard table {
+  width: 100%;
+  border-collapse: collapse;
+  background: var(--card-bg, #ffffff);
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.admin-dashboard th,
+.admin-dashboard td {
+  padding: 15px 18px;
+  text-align: left;
+  border-bottom: 1px solid var(--border-color, #e5e7eb);
+}
+
+.admin-dashboard th {
+  background: var(--table-header-bg, #f3f4f6);
+  font-weight: 600;
+}
+
+.admin-dashboard tbody tr:hover {
+  background: var(--hover-bg, #f9fafb);
+}
+
+.admin-dashboard tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.admin-dashboard td:last-child {
+  font-weight: 600;
+}
+
+@media (max-width: 768px) {
+  .admin-dashboard {
+    padding: 12px;
+    overflow-x: auto;
+  }
+
+  .admin-dashboard table {
+    min-width: 600px;
+  }
+}
+
+/* Admin Dashboard Dark Mode Fix */
+
+body[data-theme="dark"] .admin-dashboard table {
+  background: #1e293b;
+  color: #f1f5f9;
+}
+
+body[data-theme="dark"] .admin-dashboard th {
+  background: #334155;
+  color: #ffffff;
+}
+
+body[data-theme="dark"] .admin-dashboard td {
+  color: #e2e8f0;
+  border-bottom-color: #475569;
+}
+
+body[data-theme="dark"] .admin-dashboard tbody tr:hover {
+  background: #334155;
+}
+
+body[data-theme="dark"] .admin-stats-card {
+  background: #1e293b;
+  color: #ffffff;
+  border-color: #475569;
+}
+
+body[data-theme="dark"] .admin-stats-card h3 {
+  color: #cbd5e1;
+}
+
+body[data-theme="dark"] .admin-stats-card h2 {
+  color: #ffffff;
+}
+
+/* Admin Dashboard Light Mode Fix */
+
+body[data-theme="light"] .admin-stats-card {
+  background: #ffffff;
+  color: #1f2937;
+  border-color: #e5e7eb;
+}
+
+body[data-theme="light"] .admin-stats-card h3 {
+  color: #6b7280;
+}
+
+body[data-theme="light"] .admin-stats-card h2 {
+  color: #111827;
+}

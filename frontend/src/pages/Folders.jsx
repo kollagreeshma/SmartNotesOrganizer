@@ -98,7 +98,17 @@ function Folders({
                   </span>
                 </div>
 
-                <h3>{folder}</h3>
+                <h3
+                  style={{
+                    color: "#ffffff",
+                    WebkitTextFillColor: "#ffffff",
+                    display: "block",
+                    visibility: "visible",
+                    opacity: 1,
+                  }}
+                >
+                  {folder}
+                </h3>
                 <p>Organize your notes and ideas here.</p>
 
                 <div className="folder-card-footer">
